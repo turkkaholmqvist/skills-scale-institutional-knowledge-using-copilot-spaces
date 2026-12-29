@@ -2,7 +2,7 @@
 
 ## Where to Start
 
-OctoAcme's project management documentation describes one shared, iterative lifecycle for cross-functional product features, services, and integrations. Start with the [Project Management Overview](docs/octoacme-project-management-overview.md) for the principles, lifecycle, roles, artifacts, and communication cadence. Then use the stage-specific guides below as work moves from approval through delivery and improvement.
+OctoAcme's project management documentation describes one shared, iterative lifecycle for cross-functional product features, services, and integrations. Start with the [Project Management Overview](octoacme-project-management-overview.md) for the principles, lifecycle, roles, artifacts, and communication cadence. Then use the stage-specific guides below as work moves from approval through delivery and improvement.
 
 ## Project Management Processes
 
@@ -16,12 +16,12 @@ Quality controls continue through releases and retrospectives. Production releas
 
 ## Documentation
 
-- [Project Management Overview](docs/octoacme-project-management-overview.md)
-- [Project Initiation Guide](docs/octoacme-project-initiation.md)
-- [Project Planning](docs/octoacme-project-planning.md)
-- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
-- [Risk Management and Communication](docs/octoacme-risks-and-communication.md)
-- [Release and Deployment Guide](docs/octoacme-release-and-deployment.md)
-- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
-- [Roles and Personas](docs/octoacme-roles-and-personas.md)
+- [Project Management Overview](octoacme-project-management-overview.md)
+- [Project Initiation Guide](octoacme-project-initiation.md)
+- [Project Planning](octoacme-project-planning.md)
+- [Execution and Tracking](octoacme-execution-and-tracking.md)
+- [Risk Management and Communication](octoacme-risks-and-communication.md)
+- [Release and Deployment Guide](octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](octoacme-roles-and-personas.md)
 
